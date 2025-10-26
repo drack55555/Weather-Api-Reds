@@ -1,0 +1,1 @@
+A Go-based Weather API service that fetches weather data from OpenWeatherMap, caches results using Redis for fast access, and persists data in a local SQLite database. Includes REST endpoints built with Gin for easy integration and rapid development.
